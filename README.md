@@ -53,13 +53,15 @@ Engineered with a focus on tactile game feel, precision animation-driven PhysX h
 | **`W, A, S, D`** | Character Movement / Combat Strafe |
 | **`Mouse Move`** | Camera Look (Pitch / Yaw) |
 | **`Left Shift`** | Sprint (Consumes Stamina) |
-| **`Left Mouse Button`** | Melee Attack / Combo Chaining |
-| **`Right Mouse Button`** | Guard (Hold) / Aim Left Arm Cannon (when unequipped) |
-| **`Space`** | Dodge Roll / Backstep Hop / Respawn (Death Screen) |
+| **`Left Mouse Button`** | Melee Attack / Combo Chaining (Fire Arm Cannon while aiming) |
+| **`Right Mouse Button`** | Aim Left Arm Cannon (when unequipped) |
+| **`Space`** | Guard (Hold) / Perfect Parry (timed tap) / Respawn (Death Screen) |
+| **`Left Alt`** | Dodge Roll / Backstep Hop |
 | **`Middle Mouse (Scroll Click)`** | Toggle Target-Lock On / Off |
 | **`Mouse Scroll Wheel`** | Switch Lock-On Target (Left / Right) |
 | **`E`** | Equip / Sheathe Dragonslayer Greatsword |
 | **`R`** | Unleash Beast of Darkness (when Rage meter is full) |
+| **`F`** | Execute staggered enemy |
 
 ---
 

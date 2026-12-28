@@ -81,7 +81,8 @@ public class EnemyCombat : MonoBehaviour {
         // dist > 2.2m: Lunging Gap-Closer (attack2)
         // close range: 60% Light Slash (attack0), 40% Heavy Overhead Cleave (attack1)
         float dist = Vector3.Distance(transform.position, playerTarget.position);
-        int attackIndex = (dist > 2.2f) ? 2 : (Random.value < 0.6f ? 0 : 1);
+        Debug.Log(dist);
+        int attackIndex = (dist >= 1.18f) ? 2 : (Random.value < 0.6f ? 0 : 1);
 
         animator.ResetTrigger("run");
         animator.SetInteger("attackIndex", attackIndex);
@@ -90,6 +91,10 @@ public class EnemyCombat : MonoBehaviour {
         alreadyAttacked = true;
         float cooldown = (attackIndex == 1) ? 1.8f : timeBetweenAttacks;
         Invoke(nameof(ResetAttack), cooldown);
+
+        // Blade Attack Glint ~0.20s before damage frame:
+        float tellDelay = (attackIndex == 1) ? 0.60f : ((attackIndex == 2) ? 0.42f : 0.38f);
+        Invoke(nameof(PlayHeavyAttackTell), tellDelay);
     }
 
 
@@ -139,6 +144,7 @@ public class EnemyCombat : MonoBehaviour {
     }
 
     private void PlayHeavyAttackTell(){
+        if (isDead || isKnockedDown || isFakingDeath) return;
         if (audioSource != null){
             if (heavyWindupAudio != null)
                 audioSource.PlayOneShot(heavyWindupAudio);
@@ -170,6 +176,7 @@ public class EnemyCombat : MonoBehaviour {
     private void HandleDamaged(DamageData data)
     {
         if (isDead) return;
+        CancelInvoke(nameof(PlayHeavyAttackTell));
 
         if(isBlocking){
             if (audioSource != null && clashAudio != null)
@@ -320,6 +327,7 @@ public class EnemyCombat : MonoBehaviour {
     private void Die(Vector3 hitDirection = default, Vector3 hitPoint = default, float forceMultiplier = 1.0f)
     {
         isDead = true;
+        CancelInvoke(nameof(PlayHeavyAttackTell));
         StopAllCoroutines();
         if (audioSource != null && audioSource.isPlaying) audioSource.Stop();
         if (agent != null && agent.enabled) agent.enabled = false;
