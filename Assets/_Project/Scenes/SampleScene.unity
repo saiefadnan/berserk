@@ -15,14 +15,14 @@ RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 10
   m_Fog: 1
-  m_FogColor: {r: 0.035, g: 0.05, b: 0.085, a: 1}
+  m_FogColor: {r: 0.08, g: 0.11, b: 0.19, a: 1}
   m_FogMode: 3
-  m_FogDensity: 0.016
+  m_FogDensity: 0.015
   m_LinearFogStart: 0
   m_LinearFogEnd: 300
-  m_AmbientSkyColor: {r: 0.07, g: 0.09, b: 0.15, a: 1}
-  m_AmbientEquatorColor: {r: 0.035, g: 0.045, b: 0.07, a: 1}
-  m_AmbientGroundColor: {r: 0.015, g: 0.018, b: 0.026, a: 1}
+  m_AmbientSkyColor: {r: 0.16, g: 0.2, b: 0.34, a: 1}
+  m_AmbientEquatorColor: {r: 0.09, g: 0.11, b: 0.18, a: 1}
+  m_AmbientGroundColor: {r: 0.035, g: 0.045, b: 0.07, a: 1}
   m_AmbientIntensity: 1
   m_AmbientMode: 1
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
@@ -242,7 +242,7 @@ Transform:
   m_GameObject: {fileID: 35385138}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 350.46, y: 1.101, z: 252.09}
+  m_LocalPosition: {x: 470, y: 2.05, z: 264}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -33321,7 +33321,7 @@ GameObject:
   - component: {fileID: 571464562}
   - component: {fileID: 571464561}
   - component: {fileID: 571464560}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: ZoddLair_Terrain
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35439,8 +35439,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 1
-  m_Color: {r: 0.42, g: 0.55, b: 0.9, a: 1}
-  m_Intensity: 0.45
+  m_Color: {r: 0.45, g: 0.6, b: 1, a: 1}
+  m_Intensity: 1.25
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -35701,19 +35701,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6636648394272917927, guid: a1ab0ad867ae79944a5a199de18856c1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 351.468
+      value: 465.5
       objectReference: {fileID: 0}
     - target: {fileID: 6636648394272917927, guid: a1ab0ad867ae79944a5a199de18856c1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.999
+      value: 2.3809085
       objectReference: {fileID: 0}
     - target: {fileID: 6636648394272917927, guid: a1ab0ad867ae79944a5a199de18856c1, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 256.72
+      value: 290
       objectReference: {fileID: 0}
     - target: {fileID: 6636648394272917927, guid: a1ab0ad867ae79944a5a199de18856c1, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0
+      value: 0.087155804
       objectReference: {fileID: 0}
     - target: {fileID: 6636648394272917927, guid: a1ab0ad867ae79944a5a199de18856c1, type: 3}
       propertyPath: m_LocalRotation.x
@@ -35721,7 +35721,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6636648394272917927, guid: a1ab0ad867ae79944a5a199de18856c1, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 1
+      value: 0.9961947
       objectReference: {fileID: 0}
     - target: {fileID: 6636648394272917927, guid: a1ab0ad867ae79944a5a199de18856c1, type: 3}
       propertyPath: m_LocalRotation.z
@@ -36256,8 +36256,8 @@ Light:
   serializedVersion: 12
   m_Type: 2
   m_Color: {r: 1, g: 0.55, b: 0.2, a: 1}
-  m_Intensity: 2
-  m_Range: 12
+  m_Intensity: 3.2
+  m_Range: 16
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
   m_CookieSize2D: {x: 0.5, y: 0.5}
@@ -36322,8 +36322,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 48f6237d2cc2f7d4e880651e3018618b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TorchFlicker
-  baseIntensity: 2
-  flickerAmount: 0.5
+  baseIntensity: 3.2
+  flickerAmount: 0.6
   flickerSpeed: 7
 --- !u!1001 &840225843
 PrefabInstance:
@@ -38640,8 +38640,8 @@ Light:
   serializedVersion: 12
   m_Type: 2
   m_Color: {r: 1, g: 0.55, b: 0.2, a: 1}
-  m_Intensity: 2
-  m_Range: 12
+  m_Intensity: 3.2
+  m_Range: 16
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
   m_CookieSize2D: {x: 0.5, y: 0.5}
@@ -38706,8 +38706,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 48f6237d2cc2f7d4e880651e3018618b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TorchFlicker
-  baseIntensity: 2
-  flickerAmount: 0.5
+  baseIntensity: 3.2
+  flickerAmount: 0.6
   flickerSpeed: 7
 --- !u!1 &1156516961
 GameObject:
@@ -43692,19 +43692,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6636648394272917927, guid: a1ab0ad867ae79944a5a199de18856c1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 351.468
+      value: 474.5
       objectReference: {fileID: 0}
     - target: {fileID: 6636648394272917927, guid: a1ab0ad867ae79944a5a199de18856c1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.999
+      value: 2.3701658
       objectReference: {fileID: 0}
     - target: {fileID: 6636648394272917927, guid: a1ab0ad867ae79944a5a199de18856c1, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 256.72
+      value: 290
       objectReference: {fileID: 0}
     - target: {fileID: 6636648394272917927, guid: a1ab0ad867ae79944a5a199de18856c1, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0
+      value: -0.08715577
       objectReference: {fileID: 0}
     - target: {fileID: 6636648394272917927, guid: a1ab0ad867ae79944a5a199de18856c1, type: 3}
       propertyPath: m_LocalRotation.x
@@ -43712,7 +43712,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6636648394272917927, guid: a1ab0ad867ae79944a5a199de18856c1, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 1
+      value: 0.9961947
       objectReference: {fileID: 0}
     - target: {fileID: 6636648394272917927, guid: a1ab0ad867ae79944a5a199de18856c1, type: 3}
       propertyPath: m_LocalRotation.z
@@ -44112,6 +44112,70 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!1 &2054028824
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2054028826}
+  - component: {fileID: 2054028825}
+  m_Layer: 0
+  m_Name: Zodd_ArenaNavMesh
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2054028825
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2054028824}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a5ac11cc976e418e8d13136b07e1f52, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshSurface
+  m_SerializedVersion: 0
+  m_AgentTypeID: 0
+  m_CollectObjects: 1
+  m_Size: {x: 126, y: 30, z: 126}
+  m_Center: {x: 0, y: 2, z: 0}
+  m_LayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_UseGeometry: 0
+  m_DefaultArea: 0
+  m_GenerateLinks: 0
+  m_IgnoreNavMeshAgent: 1
+  m_IgnoreNavMeshObstacle: 1
+  m_OverrideTileSize: 0
+  m_TileSize: 256
+  m_OverrideVoxelSize: 0
+  m_VoxelSize: 0.16666667
+  m_MinRegionArea: 2
+  m_NavMeshData: {fileID: 23800000, guid: 939dc2683b865c6449ebe6bf2e2e89fd, type: 2}
+  m_BuildHeightMesh: 0
+--- !u!4 &2054028826
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2054028824}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 470, y: 1, z: 270}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2060485440 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: bd6993564e475494d822ae5725305919, type: 3}
@@ -60424,19 +60488,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6636648394272917927, guid: a1ab0ad867ae79944a5a199de18856c1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 351.468
+      value: 470
       objectReference: {fileID: 0}
     - target: {fileID: 6636648394272917927, guid: a1ab0ad867ae79944a5a199de18856c1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.999
+      value: 2.7197895
       objectReference: {fileID: 0}
     - target: {fileID: 6636648394272917927, guid: a1ab0ad867ae79944a5a199de18856c1, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 256.72
+      value: 293
       objectReference: {fileID: 0}
     - target: {fileID: 6636648394272917927, guid: a1ab0ad867ae79944a5a199de18856c1, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0
+      value: -0.00000004371139
       objectReference: {fileID: 0}
     - target: {fileID: 6636648394272917927, guid: a1ab0ad867ae79944a5a199de18856c1, type: 3}
       propertyPath: m_LocalRotation.x
@@ -63617,3 +63681,4 @@ SceneRoots:
   - {fileID: 571464562}
   - {fileID: 1742788371}
   - {fileID: 1756697333}
+  - {fileID: 2054028826}
